@@ -1,0 +1,16 @@
+# gradle / java build output
+build/
+.gradle/
+out/
+run/
+logs/
+.idea/
+*.iml
+*.class
+# local jdk / logs
+jdk25/
+*.log
+*.pid
+# os
+Thumbs.db
+desktop.ini

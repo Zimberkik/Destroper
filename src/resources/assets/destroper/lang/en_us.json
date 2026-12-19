@@ -1,0 +1,13 @@
+{
+  "key.category.destroper.main": "Destroper",
+  "key.destroper.zoom": "Zoom (hold + mouse wheel)",
+  "key.destroper.render": "Kill render (everything)",
+  "key.destroper.particles": "Toggle all particles",
+  "key.destroper.entities": "Hide entities + block animations",
+  "key.destroper.reload": "Reload config / bridge",
+  "key.destroper.start": "Queue file commands",
+  "key.destroper.stop": "Stop / clear queue",
+  "key.destroper.spam": "Spam file commands",
+  "key.destroper.status": "Bridge status",
+  "key.destroper.ghost": "GHOST: client ignores entities/sounds"
+}

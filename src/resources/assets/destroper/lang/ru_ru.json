@@ -1,0 +1,13 @@
+{
+  "key.category.destroper.main": "Destroper",
+  "key.destroper.zoom": "Зум (зажать + колесо)",
+  "key.destroper.render": "Убить рендер (всё)",
+  "key.destroper.particles": "Все частицы вкл/выкл",
+  "key.destroper.entities": "Скрыть сущности + анимации блоков",
+  "key.destroper.reload": "Перечитать конфиг / мост",
+  "key.destroper.start": "Залить список команд",
+  "key.destroper.stop": "Стоп / очистить очередь",
+  "key.destroper.spam": "Спам списком команд",
+  "key.destroper.status": "Статус моста",
+  "key.destroper.ghost": "GHOST: клиент не грузит сущности/звуки"
+}

@@ -1,0 +1,32 @@
+modLoader="javafml"
+loaderVersion="[66,)"
+license="MIT"
+clientSideOnly=true
+
+[[mods]]
+modId="destroper"
+version="2.0.0"
+displayName="Destroper"
+authors="Zimberkik"
+description='''Destroper 2.0 — превращаем территорию в руины.
+Z (зажать) + колесо — зум 1x..500x.
+F10 — все частицы вкл/выкл.
+F11 — скрыть все сущности кроме игроков + заморозить анимации блоков.
+F7 — убить рендер целиком (сущности, частицы, туман, руки, облака).
+F8 — залить config/destroper_commands.txt в очередь. F9 — стоп. F12 — спам списком.
+F4 — статус моста команд. F6 — перечитать config/destroper.txt.
+Мост команд: локальный TCP 127.0.0.1:25599, строки = команды, уходят на сервер мгновенно.'''
+
+[[dependencies.destroper]]
+    modId="forge"
+    mandatory=true
+    versionRange="[66,)"
+    ordering="NONE"
+    side="CLIENT"
+
+[[dependencies.destroper]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[26.3,26.4)"
+    ordering="NONE"
+    side="CLIENT"
